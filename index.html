@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DpinzTxzyy | Website</title>
+    <meta name="description" content="Your heart shone, but he never saw it from his tower">
+    <meta property="og:title" content="DpinzTxzyy | Website" />
+    <meta property="og:description" content="Your heart shone, but he never saw it from his tower" />
+    <meta property="og:url" content="https://DpinzTxzyy.vercel.app" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://files.catbox.moe/qs6dm6.jpg" />
+    <meta name="theme-color" content="#1a1a1a">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        ::-webkit-scrollbar { display: none !important; }
+        body { font-family: 'DM Sans', system-ui, sans-serif; background-color: #181818; letter-spacing: -0.4px; }
+        .bg-grid-pattern { background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px), linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px); background-size: 40px 40px; }
+        
+        /* Ubah warna ungu menjadi Merah pada gradasi "Pay" */
+        .gradient-text { 
+            background: linear-gradient(135deg, #ff4d4d 0%, #b30000 100%); 
+            -webkit-background-clip: text; 
+            -webkit-text-fill-color: transparent; 
+            background-clip: text; 
+        }
+
+        .glass-card { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.08); }
+        .profile-frame-container { position: relative; width: 80px; height: 80px; display: flex; align-items: center; justify-content: center; }
+        .profile-frame { position: absolute; width: 77px; height: 77px; border-radius: 50%; background: conic-gradient(from 0deg at 50% 50%, #FEDA77 0deg, #F58529 90deg, #DD2A7B 180deg, #8134AF 270deg, #FEDA77 360deg); animation: rotateGradient 6s linear infinite; display: flex; align-items: center; justify-content: center; padding: 3px; }
+        .profile-image { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; border: 3px solid #181818; background: #181818; position: relative; z-index: 10; }
+        @keyframes rotateGradient { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+        .hover-lift { transition: all 0.3s ease; }
+        .hover-lift:hover { transform: translateY(-2px); }
+        
+        .instagram-color {
+            background: -webkit-linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .music-glow { 
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.15); 
+            border: 1px solid rgba(255, 255, 255, 0.2) !important;
+        }
+        
+        .music-playing { animation: whitePulse 2.5s infinite; }
+        @keyframes whitePulse {
+            0% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.2); }
+            70% { box-shadow: 0 0 0 10px rgba(255, 255, 255, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0); }
+        }
+    </style>
+</head>
+<body class="bg-[#181818] text-gray-200 antialiased bg-grid-pattern">
+    <div class="min-h-screen relative">
+        <nav class="px-6 md:px-8 py-6">
+            <div class="max-w-6xl mx-auto flex justify-between items-center">
+                <div class="text-2xl font-bold italic"><span class="text-white">Dpinz</span><span class="gradient-text">Txzyy</span></div>
+                <div class="flex items-center gap-2 text-sm text-gray-400"><i class="fas fa-globe text-white"></i> D-SimpleWebsite</div>
+            </div>
+        </nav>
+        
+        <section class="py-12 px-6 md:px-8 text-center relative">
+            <div class="max-w-4xl mx-auto relative">
+                <div class="absolute right-0 -top-4 md:right-10 md:-top-10">
+                    <button id="musicToggle" class="music-glow w-12 h-12 rounded-full bg-[#212121] flex items-center justify-center text-gray-200 shadow-xl hover:scale-110 transition-all z-50">
+                        <i id="musicIcon" class="fas fa-headset text-xl"></i>
+                    </button>
+                </div>
+
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-[#212121] border border-[#2E2E2E] text-xs text-gray-400 font-medium mb-6 rounded-lg">
+                    <i class="fas fa-heart text-red-500"></i><span>Dukung Terus Saya</span>
+                </div>
+                
+                <h1 class="text-4xl md:text-5xl font-semibold text-white mb-6 leading-tight">
+                    Welcome To My Website
+                </h1>
+                
+                <p class="text-lg text-gray-400 max-w-2xl mx-auto leading-relaxed">
+                    Hallo bro! Selamat datang di simple website saya.
+                </p>
+            </div>
+        </section>
+        
+        <section class="py-4 px-6 md:px-8">
+            <div class="max-w-2xl mx-auto space-y-4">
+                <div class="glass-card rounded-lg p-6">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="profile-frame-container">
+                            <div class="profile-frame"></div>
+                            <img src="https://files.catbox.moe/qs6dm6.jpg" alt="Profile" class="profile-image">
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <h3 class="text-white font-semibold">DpinzTxzyy</h3>
+                                <span class="text-blue-400"><i class="fas fa-check-circle"></i></span>
+                            </div>
+                            <p class="text-gray-400 text-sm italic">I am a beginner programmer and I am a student.</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-3 gap-4 border-t border-white/5 pt-4">
+                        <div class="text-center"><div class="text-lg font-bold text-white">9422</div><div class="text-xs text-gray-500">Followers</div></div>
+                        <div class="text-center"><div class="text-lg font-bold text-white">12</div><div class="text-xs text-gray-500">Projects</div></div>
+                        <div class="text-center"><div class="text-lg font-bold text-white">2 Years</div><div class="text-xs text-gray-500">Experience</div></div>
+                    </div>
+                </div>
+                
+                <div class="glass-card rounded-lg p-6">
+                    <div class="flex items-center gap-3 mb-2">
+                        <div class="w-10 h-10 bg-[#212121] border border-[#2E2E2E] rounded-lg flex items-center justify-center">
+                            <i class="fas fa-envelope text-white"></i>
+                        </div>
+                        <h3 class="text-white font-semibold">Quote Of The Day</h3>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">Investasi ke otak itu bunga hasilnya paling tinggi. Skill lo adalah mesin cetak uang yang sebenernya.</p>
+                </div>
+                
+                <div class="glass-card rounded-lg p-6">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-[#212121] border border-[#2E2E2E] rounded-lg flex items-center justify-center">
+                            <i class="fas fa-code text-white"></i>
+                        </div>
+                        <h3 class="text-white font-semibold">My Skills</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 flex items-center justify-center"><i class="fab fa-html5 text-[#E34F26] text-lg"></i></div>
+                            <span class="text-gray-400 text-sm font-medium">HTML - Beginner</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 flex items-center justify-center"><i class="fab fa-css3-alt text-[#1572B6] text-lg"></i></div>
+                            <span class="text-gray-400 text-sm font-medium">CSS - Beginner</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 flex items-center justify-center"><i class="fab fa-js text-[#F7DF1E] text-lg"></i></div>
+                            <span class="text-gray-400 text-sm font-medium">JavaScript - Decent</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 flex items-center justify-center"><i class="fab fa-python text-[#3776AB] text-lg"></i></div>
+                            <span class="text-gray-400 text-sm font-medium">Python - Beginner</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-lg p-6">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-[#212121] border border-[#2E2E2E] rounded-lg flex items-center justify-center">
+                            <i class="fas fa-users text-white"></i>
+                        </div>
+                        <h3 class="text-white font-semibold">Social Media</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <a href="https://wa.me/6285212227533" target="_blank" class="flex items-center gap-3 p-3 bg-[#212121] border border-[#2E2E2E] rounded-lg hover:border-green-500 transition-colors hover-lift">
+                            <div class="w-8 h-8 flex items-center justify-center">
+                                <i class="fab fa-whatsapp text-green-500 text-lg"></i>
+                            </div>
+                            <span class="text-white text-sm">WhatsApp</span>
+                        </a>
+                        <a href="https://www.instagram.com/IRFANDAVINLIANDRA" target="_blank" class="flex items-center gap-3 p-3 bg-[#212121] border border-[#2E2E2E] rounded-lg hover:border-pink-500 transition-colors hover-lift">
+                            <div class="w-8 h-8 flex items-center justify-center">
+                                <i class="fab fa-instagram instagram-color text-lg"></i>
+                            </div>
+                            <span class="text-white text-sm">Instagram</span>
+                        </a>
+                        <a href="https://t.me/andry919" target="_blank" class="flex items-center gap-3 p-3 bg-[#212121] border border-[#2E2E2E] rounded-lg hover:border-blue-500 transition-colors hover-lift">
+                            <div class="w-8 h-8 flex items-center justify-center">
+                                <i class="fab fa-telegram text-blue-500 text-lg"></i>
+                            </div>
+                            <span class="text-white text-sm">Telegram</span>
+                        </a>
+                        <a href="https://github.com/ibenkx" target="_blank" class="flex items-center gap-3 p-3 bg-[#212121] border border-[#2E2E2E] rounded-lg hover:border-gray-400 transition-colors hover-lift">
+                            <div class="w-8 h-8 flex items-center justify-center">
+                                <i class="fab fa-github text-white text-lg"></i>
+                            </div>
+                            <span class="text-white text-sm">GitHub</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <footer class="bg-[#212121] border-t border-[#2E2E2E] py-8 px-6 mt-12 text-center">
+            <div class="max-w-2xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="text-2xl font-bold italic text-white">Dpinz<span class="gradient-text">Txzyy</span></div>
+                <p class="text-gray-400 text-sm">© DpinzTxzyy • Still a Beginner in 2026</p>
+            </div>
+        </footer>
+    </div>
+
+    <audio id="bgMusic" loop preload="auto">
+        <source src="https://files.catbox.moe/nf54ou.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const audio = document.getElementById("bgMusic");
+        const musicToggle = document.getElementById("musicToggle");
+        const musicIcon = document.getElementById("musicIcon");
+        audio.volume = 0.5;
+
+        function toggleMusic() {
+            if (audio.paused) {
+                audio.play();
+                musicToggle.classList.add('music-playing');
+                musicIcon.classList.replace('fa-headset', 'fa-pause');
+            } else {
+                audio.pause();
+                musicToggle.classList.remove('music-playing');
+                musicIcon.classList.replace('fa-pause', 'fa-headset');
+            }
+        }
+
+        musicToggle.addEventListener('click', (e) => {
+            e.stopPropagation();
+            toggleMusic();
+        });
+
+        function autoStartOnce() {
+            if (audio.paused) {
+                audio.play();
+                musicToggle.classList.add('music-playing');
+                musicIcon.classList.replace('fa-headset', 'fa-pause');
+            }
+            document.removeEventListener('click', autoStartOnce);
+        }
+        document.addEventListener('click', autoStartOnce);
+    </script>
+</body>
+</html>
